@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">11Homyakov23102</string>
+    <string name="sun">Солнце</string>
+    <string name="grass">Трава</string>
+    <string name="sky">Небо</string>
+    <string name="clock">Часы</string>
+    <string name="hour">Стрелка</string>
+    <string name="launch">Сделать день</string>
+    <string name="moon">Луна</string>
+
+</resources>
